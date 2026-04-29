@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/karin/Downloads/landing_legal%20(1).html#contacto -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KB &amp; Asociados — Asesoría Legal Integral</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Georgia',serif;color:#1a1a1a;background:#fff}
+  a{text-decoration:none;color:inherit}
+
+  nav{background:#111;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:68px;position:sticky;top:0;z-index:100}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-icon{width:40px;height:40px;background:#1a1a1a;border:2px solid #c9a84c;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#c9a84c;letter-spacing:-1px}
+  .logo-text{color:#fff;font-size:18px;font-weight:700;letter-spacing:1px}
+  .logo-sub{color:#c9a84c;font-size:11px;font-family:Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;display:block;margin-top:-2px}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:#ccc;font-size:14px;font-family:Arial,sans-serif;letter-spacing:.4px;transition:color .2s}
+  .nav-links a:hover{color:#c9a84c}
+  .nav-cta{background:#c9a84c;color:#111!important;padding:8px 20px;border-radius:3px;font-weight:700!important}
+
+  .hero{background:#111;padding:90px 5% 80px;display:flex;align-items:center;gap:60px}
+  .hero-text{flex:1}
+  .hero-badge{display:inline-block;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.35);color:#c9a84c;font-size:11px;font-family:Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;padding:6px 16px;border-radius:2px;margin-bottom:24px}
+  .hero h1{font-size:44px;line-height:1.15;color:#fff;margin-bottom:20px}
+  .hero h1 span{color:#c9a84c}
+  .hero p{font-size:17px;color:#aaa;font-family:Arial,sans-serif;line-height:1.75;max-width:520px;margin-bottom:36px}
+  .btn-primary{background:#c9a84c;color:#111;padding:14px 32px;font-size:15px;font-weight:700;font-family:Arial,sans-serif;border:none;border-radius:3px;cursor:pointer;letter-spacing:.4px;display:inline-block;transition:background .2s}
+  .btn-primary:hover{background:#dbb85a}
+  .btn-outline{background:transparent;color:#c9a84c;padding:14px 32px;font-size:15px;font-weight:600;font-family:Arial,sans-serif;border:2px solid #c9a84c;border-radius:3px;cursor:pointer;margin-left:12px;display:inline-block;transition:all .2s}
+  .btn-outline:hover{background:rgba(201,168,76,.1)}
+  .hero-stats{flex:0 0 260px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .stat-card{background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);border-radius:6px;padding:22px 14px;text-align:center}
+  .stat-num{font-size:32px;font-weight:700;color:#c9a84c;display:block}
+  .stat-label{font-size:12px;color:#888;font-family:Arial,sans-serif;margin-top:4px;line-height:1.4}
+
+  section{padding:72px 5%}
+  .section-label{font-size:11px;font-family:Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c9a84c;margin-bottom:10px}
+  .section-title{font-size:32px;color:#111;margin-bottom:12px}
+  .section-sub{font-size:16px;color:#666;font-family:Arial,sans-serif;line-height:1.7;max-width:580px;margin-bottom:44px}
+  .divider{width:44px;height:3px;background:#c9a84c;margin:12px 0 18px}
+
+  .services{background:#f5f3ef}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+  .service-card{background:#fff;border-radius:6px;padding:30px 22px;border-top:3px solid #c9a84c;transition:box-shadow .2s}
+  .service-card:hover{box-shadow:0 8px 28px rgba(0,0,0,.1)}
+  .service-icon{width:42px;height:42px;background:#111;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .service-icon svg{width:20px;height:20px;fill:#c9a84c}
+  .service-card h3{font-size:17px;color:#111;margin-bottom:8px}
+  .service-card p{font-size:14px;color:#777;font-family:Arial,sans-serif;line-height:1.7}
+
+  .why{background:#fff}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+  .why-item{padding:24px 16px;border-left:3px solid #c9a84c;background:#faf9f6}
+  .why-item h4{font-size:16px;color:#111;margin-bottom:8px}
+  .why-item p{font-size:14px;color:#777;font-family:Arial,sans-serif;line-height:1.65}
+
+  .karina{background:#111;display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:center}
+  .karina .section-title{color:#fff}
+  .karina .section-sub{color:#aaa}
+  .karina .section-label{color:#c9a84c}
+  .karina .divider{background:#c9a84c}
+  .kb-avatar{width:100%;aspect-ratio:1;background:#1a1a1a;border:2px solid rgba(201,168,76,.3);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px}
+  .kb-avatar-icon{width:90px;height:90px;background:rgba(201,168,76,.1);border:2px solid #c9a84c;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700;color:#c9a84c;letter-spacing:-2px}
+  .kb-avatar p{font-size:13px;color:#888;font-family:Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+  .tag{display:inline-block;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.3);color:#c9a84c;font-size:12px;font-family:Arial,sans-serif;padding:4px 12px;border-radius:20px;margin:4px 4px 4px 0}
+
+  .testimonials{background:#f5f3ef}
+  .test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .test-card{background:#fff;border-radius:6px;padding:26px 22px;border-bottom:3px solid #c9a84c}
+  .stars{color:#c9a84c;font-size:15px;margin-bottom:10px}
+  .test-card blockquote{font-size:15px;color:#555;font-style:italic;line-height:1.75;margin-bottom:14px}
+  .test-author{font-size:13px;color:#999;font-family:Arial,sans-serif;font-weight:600}
+
+  .contact-section{background:#111;padding:72px 5%}
+  .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .contact-section .section-title{color:#fff}
+  .contact-section .section-label{color:#c9a84c}
+  .contact-section .divider{background:#c9a84c}
+  .contact-section p{font-size:15px;color:#aaa;font-family:Arial,sans-serif;line-height:1.8;margin-bottom:28px}
+  .contact-detail{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .contact-detail svg{width:18px;height:18px;fill:#c9a84c;flex-shrink:0}
+  .contact-detail span{font-size:15px;color:#ccc;font-family:Arial,sans-serif}
+  .contact-detail a{color:#c9a84c}
+  .form-group{margin-bottom:16px}
+  .form-group label{display:block;font-size:13px;font-family:Arial,sans-serif;color:#888;margin-bottom:6px;letter-spacing:.3px}
+  .form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 14px;border:1px solid #333;border-radius:4px;font-size:15px;font-family:Arial,sans-serif;color:#fff;background:#1a1a1a;transition:border .2s}
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:#c9a84c}
+  .form-group select option{background:#1a1a1a}
+  .form-group textarea{height:100px;resize:vertical}
+
+  .wsp-float{position:fixed;bottom:28px;right:28px;z-index:999;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.3);transition:transform .2s}
+  .wsp-float:hover{transform:scale(1.08)}
+  .wsp-float svg{width:30px;height:30px;fill:#fff}
+
+  footer{background:#0a0a0a;padding:28px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  footer p{font-size:12px;color:#555;font-family:Arial,sans-serif}
+
+  @media(max-width:768px){
+    .hero{flex-direction:column;padding:50px 5%}
+    .hero h1{font-size:30px}
+    .hero-stats{width:100%}
+    .karina{grid-template-columns:1fr}
+    .contact-wrap{grid-template-columns:1fr}
+    nav .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="https://wa.me/5491136086818" target="_blank" class="wsp-float" title="Consultar por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</a>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">KB</div>
+    <div>
+      <span class="logo-text">KB &amp; ASOCIADOS</span>
+      <span class="logo-sub">Asesoría legal integral</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/karin/Downloads/landing_legal%20(1).html#servicios">Servicios</a></li>
+    <li><a href="file:///C:/Users/karin/Downloads/landing_legal%20(1).html#estudio">El estudio</a></li>
+    <li><a href="file:///C:/Users/karin/Downloads/landing_legal%20(1).html#testimonios">Referencias</a></li>
+    <li><a href="file:///C:/Users/karin/Downloads/landing_legal%20(1).html#contacto" class="nav-cta">Consulta gratuita</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-badge">CABA y Provincia de Buenos Aires</div>
+    <h1>Asesoría legal <span>integral</span> para defender tus derechos</h1>
+    <p>Brindamos soluciones jurídicas personalizadas en derecho de familia, accidentes, daños y derecho laboral. Atención presencial y online.</p>
+    <a href="https://wa.me/5491136086818" target="_blank" class="btn-primary">Consultar por WhatsApp</a>
+    <a href="file:///C:/Users/karin/Downloads/landing_legal%20(1).html#servicios" class="btn-outline">Ver servicios</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-card"><span class="stat-num">CABA</span><span class="stat-label">y Provincia de Buenos Aires</span></div>
+    <div class="stat-card"><span class="stat-num">100%</span><span class="stat-label">Confidencialidad garantizada</span></div>
+    <div class="stat-card"><span class="stat-num">Online</span><span class="stat-label">Atención presencial y virtual</span></div>
+    <div class="stat-card"><span class="stat-num">Gratis</span><span class="stat-label">Primera consulta sin cargo</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="servicios">
+  <div class="section-label">Áreas de práctica</div>
+  <h2 class="section-title">Nuestros servicios</h2>
+  <div class="divider"></div>
+  <p class="section-sub">Nos especializamos en las ramas del derecho que más impactan en la vida cotidiana de las personas y las familias.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path></svg>
+      </div>
+      <h3>Derecho de Familia</h3>
+      <p>Divorcios, alimentos, régimen de visitas, custodia, adopciones, violencia familiar y uniones convivenciales.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"></path></svg>
+      </div>
+      <h3>Accidentes de Tránsito</h3>
+      <p>Reclamación de indemnizaciones por lesiones, daños materiales y fallecimiento. Gestión ante aseguradoras.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"></path></svg>
+      </div>
+      <h3>Daños y Perjuicios</h3>
+      <p>Responsabilidad civil, mala praxis, daño moral, daño material y lucro cesante. Juicio y negociación extrajudicial.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 8 1.34 8 4v2H4v-2c0-2.66 5.3-4 8-4zm0-2a4 4 0 100-8 4 4 0 000 8z"></path></svg>
+      </div>
+      <h3>Derecho Laboral</h3>
+      <p>Despidos, liquidaciones, accidentes laborales, enfermedades profesionales, ART e indemnizaciones.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"></path></svg>
+      </div>
+      <h3>Derecho del Consumidor</h3>
+      <p>Defensa de consumidores frente a incumplimientos de empresas, servicios deficientes y productos con fallas.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2l-5.5 9h11L12 2zm0 3.84L13.93 9h-3.87L12 5.84zM17.5 13c-2.49 0-4.5 2.01-4.5 4.5S15.01 22 17.5 22s4.5-2.01 4.5-4.5S19.99 13 17.5 13zm0 7a2.5 2.5 0 010-5 2.5 2.5 0 010 5zM3 21.5h8v-8H3v8zm2-6h4v4H5v-4z"></path></svg>
+      </div>
+      <h3>Derecho de la Salud</h3>
+      <p>Cobertura de obras sociales y prepagas, mala praxis médica y acceso a tratamientos y medicamentos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="estudio">
+  <div class="section-label">Por qué elegirnos</div>
+  <h2 class="section-title">Compromiso con cada caso</h2>
+  <div class="divider"></div>
+  <p class="section-sub">En KB &amp; Asociados cada cliente recibe una atención personalizada, con absoluta confidencialidad y total transparencia.</p>
+  <div class="why-grid">
+    <div class="why-item">
+      <h4>Atención personalizada</h4>
+      <p>Cada caso es único. Diseñamos la estrategia jurídica más adecuada para su situación específica.</p>
+    </div>
+    <div class="why-item">
+      <h4>Confidencialidad total</h4>
+      <p>Todo lo que nos cuenta está amparado por el secreto profesional. Su privacidad es nuestra prioridad.</p>
+    </div>
+    <div class="why-item">
+      <h4>Presencial y online</h4>
+      <p>Atendemos en CABA y Provincia de Buenos Aires, con opción de consulta virtual para mayor comodidad.</p>
+    </div>
+    <div class="why-item">
+      <h4>Honorarios claros</h4>
+      <p>Presupuesto transparente desde el primer momento, sin costos ocultos ni sorpresas en el proceso.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KARINA / ESTUDIO -->
+<section class="karina" style="padding:72px 5%">
+  <div class="kb-avatar">
+    <div class="kb-avatar-icon">KB</div>
+    <p>Estudio Jurídico</p>
+  </div>
+  <div>
+    <div class="section-label">El estudio</div>
+    <h2 class="section-title">Dra. Karina Barral</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Abogada matriculada, con especialización en asesoría legal integral para personas y familias en el ámbito de CABA y la Provincia de Buenos Aires.</p>
+    <div>
+      <span class="tag">Derecho de Familia</span>
+      <span class="tag">Accidentes de Tránsito</span>
+      <span class="tag">Daños y Perjuicios</span>
+      <span class="tag">Derecho Laboral</span>
+      <span class="tag">Accidentes Laborales</span>
+      <span class="tag">Derecho del Consumidor</span>
+      <span class="tag">Derecho de la Salud</span>
+    </div>
+    <p style="margin-top:20px;font-size:13px;color:#666;font-family:Arial,sans-serif;">Matrícula T° XIII F° 357 CALM</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonios">
+  <div class="section-label">Referencias</div>
+  <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+  <div class="divider"></div>
+  <p class="section-sub">La confianza de quienes nos eligen es la mejor carta de presentación.</p>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Me ayudó en un momento muy difícil de separación. Explica todo con claridad, sin vueltas. Me sentí acompañada en todo el proceso."</blockquote>
+      <div class="test-author">— M.L., caso de familia</div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Tuve un accidente de tránsito y no sabía qué hacer. Karina se encargó de todo con la aseguradora y logró una muy buena indemnización."</blockquote>
+      <div class="test-author">— R.G., accidente de tránsito</div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Me despidieron sin causa y gracias a su gestión recibí la indemnización completa que me correspondía. Muy recomendable."</blockquote>
+      <div class="test-author">— F.T., caso laboral</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contacto">
+  <div class="contact-wrap">
+    <div>
+      <div class="section-label">Contacto</div>
+      <h2 class="section-title">Consultá sin compromiso</h2>
+      <div class="divider"></div>
+      <p>La primera consulta es gratuita. Contanos tu caso y te orientamos sobre los pasos a seguir, sin ningún costo.</p>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+        <span><a href="https://wa.me/5491136086818" target="_blank">11 3608-6818 (WhatsApp)</a></span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"></path></svg>
+        <span>2103-7649</span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+        <span>CABA y Provincia de Buenos Aires</span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"></path></svg>
+        <span>Atención presencial y online</span>
+      </div>
+    </div>
+    <div>
+      <div class="form-group">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Tu nombre">
+      </div>
+      <div class="form-group">
+        <label>Teléfono o WhatsApp</label>
+        <input type="tel" placeholder="+54 11 ....">
+      </div>
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" placeholder="correo@ejemplo.com">
+      </div>
+      <div class="form-group">
+        <label>Área de consulta</label>
+        <select>
+          <option value="">Seleccionar...</option>
+          <option>Derecho de Familia</option>
+          <option>Accidente de Tránsito</option>
+          <option>Daños y Perjuicios</option>
+          <option>Derecho Laboral / Accidente Laboral</option>
+          <option>Derecho del Consumidor</option>
+          <option>Derecho de la Salud</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Contanos brevemente tu caso</label>
+        <textarea placeholder="Describí tu situación..."></textarea>
+      </div>
+      <a href="https://wa.me/5491136086818" target="_blank" class="btn-primary" style="display:block;text-align:center;width:100%">Enviar consulta por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div style="display:flex;align-items:center;gap:10px">
+    <div style="width:32px;height:32px;border:1.5px solid #c9a84c;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#c9a84c">KB</div>
+    <span style="color:#888;font-family:Arial,sans-serif;font-size:14px">KB &amp; Asociados</span>
+  </div>
+  <p>© 2025 KB &amp; Asociados — Asesoría Legal Integral</p>
+  <p>Mat. T° XIII F° 357 CALM</p>
+</footer>
+
+
+
+</body></html>
